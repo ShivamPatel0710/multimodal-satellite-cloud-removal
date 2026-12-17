@@ -1,0 +1,24 @@
+# Raw SEN12MS-CR archives (65.28 GB) and extracted GeoTIFF patches (18.87 GB)
+datasets/raw/
+datasets/processed/ROIs1158_spring_s1/
+datasets/processed/ROIs1158_spring_s2/
+datasets/processed/ROIs1158_spring_s2_cloudy/
+
+# Model checkpoints (large .pt binaries; multimodal best_checkpoint.pt is 171.9 MB > GitHub 100 MB limit)
+checkpoints/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local IDE / agent hook runtime files
+.github/modernize/
+.vscode/
+
+# OS / temporary artifacts
+Thumbs.db
+.DS_Store
+*.tmp

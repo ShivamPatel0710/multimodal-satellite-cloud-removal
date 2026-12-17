@@ -1,0 +1,33 @@
+experiment_id: baseline_unet_v1
+seed: 42
+
+data:
+  processed_dir: datasets/processed
+  train_csv: datasets/processed/splits/train.csv
+  val_csv: datasets/processed/splits/val.csv
+  test_csv: datasets/processed/splits/test.csv
+  norm_config: datasets/processed/splits/normalization_stats.json
+  augment: true
+
+model:
+  type: baseline
+  in_channels: 13
+  out_channels: 13
+  base_channels: 32
+
+loss:
+  l1_weight: 1.0
+  mse_weight: 0.25
+  sam_weight: 0.10
+
+training:
+  epochs: 8
+  batch_size: 4
+  grad_accum_steps: 2
+  lr: 0.0005
+  min_lr: 0.000001
+  weight_decay: 0.0001
+  grad_clip_norm: 1.0
+  early_stopping_patience: 4
+  num_workers: 0
+  use_amp: false

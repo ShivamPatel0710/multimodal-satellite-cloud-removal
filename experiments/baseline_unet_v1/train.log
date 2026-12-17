@@ -1,0 +1,42 @@
+2026-12-17 00:07:57,562 | INFO | trainer.baseline_unet_v1 | Starting baseline_unet_v1 | device=cuda | amp=True | params=6230349 | train=3599 | val=781 | batch=4x2
+2026-12-17 01:02:44,172 | INFO | trainer.baseline_unet_v1 | Starting baseline_unet_v1 | device=cuda | amp=True | params=6230349 | train=3599 | val=781 | batch=4x2 | workers=0
+2026-12-17 01:06:08,464 | INFO | trainer.baseline_unet_v1 | Starting baseline_unet_v1 | device=cuda | amp=True | params=6230349 | train=3599 | val=781 | batch=4x2 | workers=0
+2026-12-17 01:09:54,896 | INFO | trainer.baseline_unet_v1 | Epoch 01 step 250/900 | avg_loss=nan | 226.4s
+2026-12-17 01:16:08,832 | INFO | trainer.baseline_unet_v1 | Starting baseline_unet_v1 | device=cuda | amp=False | params=6230349 | train=3599 | val=781 | batch=4x2 | workers=0
+2026-12-17 01:17:58,067 | INFO | trainer.baseline_unet_v1 | Epoch 01 step 250/900 | avg_loss=0.4458 | 109.2s
+2026-12-17 01:19:45,513 | INFO | trainer.baseline_unet_v1 | Epoch 01 step 500/900 | avg_loss=0.4020 | 216.7s
+2026-12-17 01:21:30,217 | INFO | trainer.baseline_unet_v1 | Epoch 01 step 750/900 | avg_loss=0.3831 | 321.4s
+2026-12-17 01:23:52,174 | INFO | trainer.baseline_unet_v1 | Epoch 01/08 | train=0.3765 | val=0.6653 | l1=0.5070 | sam=0.3275 | lr=4.81e-04 | 462.7s | vram=1290MB [BEST]
+2026-12-17 01:25:15,623 | INFO | trainer.baseline_unet_v1 | Epoch 02 step 250/900 | avg_loss=0.3204 | 83.4s
+2026-12-17 01:26:41,602 | INFO | trainer.baseline_unet_v1 | Epoch 02 step 500/900 | avg_loss=0.3199 | 169.4s
+2026-12-17 01:28:05,914 | INFO | trainer.baseline_unet_v1 | Epoch 02 step 750/900 | avg_loss=0.3193 | 253.7s
+2026-12-17 11:35:22,703 | INFO | trainer.baseline_unet_v1 | Resumed baseline_unet_v1 from epoch 1 (best_val_loss=0.66528)
+2026-12-17 11:35:22,704 | INFO | trainer.baseline_unet_v1 | Starting baseline_unet_v1 | device=cuda | amp=False | params=6230349 | train=3599 | val=781 | batch=4x2 | workers=0
+2026-12-17 11:37:36,576 | INFO | trainer.baseline_unet_v1 | Epoch 02 step 250/900 | avg_loss=0.3245 | 133.9s
+2026-12-17 11:39:32,142 | INFO | trainer.baseline_unet_v1 | Epoch 02 step 500/900 | avg_loss=0.3258 | 249.4s
+2026-12-17 11:41:31,818 | INFO | trainer.baseline_unet_v1 | Epoch 02 step 750/900 | avg_loss=0.3247 | 369.1s
+2026-12-17 11:43:54,160 | INFO | trainer.baseline_unet_v1 | Epoch 02/08 | train=0.3246 | val=0.6699 | l1=0.5140 | sam=0.3189 | lr=4.27e-04 | 511.0s | vram=1312MB
+2026-12-17 11:45:42,368 | INFO | trainer.baseline_unet_v1 | Epoch 03 step 250/900 | avg_loss=0.3043 | 108.2s
+2026-12-17 11:47:30,437 | INFO | trainer.baseline_unet_v1 | Epoch 03 step 500/900 | avg_loss=0.3037 | 216.3s
+2026-12-17 11:49:06,196 | INFO | trainer.baseline_unet_v1 | Epoch 03 step 750/900 | avg_loss=0.3036 | 312.0s
+2026-12-17 11:50:55,360 | INFO | trainer.baseline_unet_v1 | Epoch 03/08 | train=0.3059 | val=0.4924 | l1=0.3929 | sam=0.2794 | lr=3.46e-04 | 420.6s | vram=1312MB [BEST]
+2026-12-17 11:52:20,690 | INFO | trainer.baseline_unet_v1 | Epoch 04 step 250/900 | avg_loss=0.3010 | 85.3s
+2026-12-17 11:53:42,875 | INFO | trainer.baseline_unet_v1 | Epoch 04 step 500/900 | avg_loss=0.2979 | 167.5s
+2026-12-17 11:55:04,895 | INFO | trainer.baseline_unet_v1 | Epoch 04 step 750/900 | avg_loss=0.2912 | 249.5s
+2026-12-17 11:56:47,266 | INFO | trainer.baseline_unet_v1 | Epoch 04/08 | train=0.2915 | val=0.7162 | l1=0.5388 | sam=0.3175 | lr=2.51e-04 | 351.7s | vram=1312MB
+2026-12-17 11:58:08,926 | INFO | trainer.baseline_unet_v1 | Epoch 05 step 250/900 | avg_loss=0.2820 | 81.7s
+2026-12-17 11:59:30,896 | INFO | trainer.baseline_unet_v1 | Epoch 05 step 500/900 | avg_loss=0.2790 | 163.6s
+2026-12-17 12:01:02,395 | INFO | trainer.baseline_unet_v1 | Epoch 05 step 750/900 | avg_loss=0.2811 | 255.1s
+2026-12-17 12:03:07,674 | INFO | trainer.baseline_unet_v1 | Epoch 05/08 | train=0.2817 | val=0.4885 | l1=0.3906 | sam=0.2487 | lr=1.55e-04 | 379.8s | vram=1312MB [BEST]
+2026-12-17 12:04:48,441 | INFO | trainer.baseline_unet_v1 | Epoch 06 step 250/900 | avg_loss=0.2733 | 100.8s
+2026-12-17 12:06:20,525 | INFO | trainer.baseline_unet_v1 | Epoch 06 step 500/900 | avg_loss=0.2722 | 192.9s
+2026-12-17 12:07:44,501 | INFO | trainer.baseline_unet_v1 | Epoch 06 step 750/900 | avg_loss=0.2679 | 276.8s
+2026-12-17 12:09:25,062 | INFO | trainer.baseline_unet_v1 | Epoch 06/08 | train=0.2698 | val=0.4307 | l1=0.3428 | sam=0.2277 | lr=7.41e-05 | 376.9s | vram=1312MB [BEST]
+2026-12-17 12:10:47,295 | INFO | trainer.baseline_unet_v1 | Epoch 07 step 250/900 | avg_loss=0.2631 | 82.2s
+2026-12-17 12:12:10,809 | INFO | trainer.baseline_unet_v1 | Epoch 07 step 500/900 | avg_loss=0.2636 | 165.7s
+2026-12-17 12:13:33,977 | INFO | trainer.baseline_unet_v1 | Epoch 07 step 750/900 | avg_loss=0.2648 | 248.9s
+2026-12-17 12:15:14,787 | INFO | trainer.baseline_unet_v1 | Epoch 07/08 | train=0.2634 | val=0.4259 | l1=0.3437 | sam=0.2356 | lr=2.00e-05 | 349.2s | vram=1312MB [BEST]
+2026-12-17 12:16:37,364 | INFO | trainer.baseline_unet_v1 | Epoch 08 step 250/900 | avg_loss=0.2633 | 82.6s
+2026-12-17 12:17:59,590 | INFO | trainer.baseline_unet_v1 | Epoch 08 step 500/900 | avg_loss=0.2638 | 164.8s
+2026-12-17 12:19:22,034 | INFO | trainer.baseline_unet_v1 | Epoch 08 step 750/900 | avg_loss=0.2608 | 247.2s
+2026-12-17 12:21:02,495 | INFO | trainer.baseline_unet_v1 | Epoch 08/08 | train=0.2604 | val=0.5960 | l1=0.4639 | sam=0.2969 | lr=1.00e-06 | 347.5s | vram=1312MB

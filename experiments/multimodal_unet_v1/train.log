@@ -1,0 +1,33 @@
+2026-12-17 12:22:15,227 | INFO | trainer.multimodal_unet_v1 | Starting multimodal_unet_v1 | device=cuda | amp=False | params=14993509 | train=3599 | val=781 | batch=4x2 | workers=0
+2026-12-17 12:24:04,766 | INFO | trainer.multimodal_unet_v1 | Epoch 01 step 250/900 | avg_loss=0.3879 | 109.5s
+2026-12-17 12:25:49,525 | INFO | trainer.multimodal_unet_v1 | Epoch 01 step 500/900 | avg_loss=0.3526 | 214.3s
+2026-12-17 12:27:33,826 | INFO | trainer.multimodal_unet_v1 | Epoch 01 step 750/900 | avg_loss=0.3294 | 318.6s
+2026-12-17 12:29:44,278 | INFO | trainer.multimodal_unet_v1 | Epoch 01/08 | train=0.3199 | val=0.5328 | l1=0.4153 | sam=0.2557 | lr=4.81e-04 | 447.9s | vram=2381MB [BEST]
+2026-12-17 12:31:18,945 | INFO | trainer.multimodal_unet_v1 | Epoch 02 step 250/900 | avg_loss=0.2524 | 94.7s
+2026-12-17 12:32:54,334 | INFO | trainer.multimodal_unet_v1 | Epoch 02 step 500/900 | avg_loss=0.2536 | 190.1s
+2026-12-17 12:34:28,996 | INFO | trainer.multimodal_unet_v1 | Epoch 02 step 750/900 | avg_loss=0.2517 | 284.7s
+2026-12-17 12:36:28,016 | INFO | trainer.multimodal_unet_v1 | Epoch 02/08 | train=0.2494 | val=0.4601 | l1=0.3698 | sam=0.2327 | lr=4.27e-04 | 402.3s | vram=2381MB [BEST]
+2026-12-17 12:38:04,399 | INFO | trainer.multimodal_unet_v1 | Epoch 03 step 250/900 | avg_loss=0.2360 | 96.4s
+2026-12-17 12:39:39,643 | INFO | trainer.multimodal_unet_v1 | Epoch 03 step 500/900 | avg_loss=0.2333 | 191.6s
+2026-12-17 12:41:14,714 | INFO | trainer.multimodal_unet_v1 | Epoch 03 step 750/900 | avg_loss=0.2293 | 286.7s
+2026-12-17 12:43:12,115 | INFO | trainer.multimodal_unet_v1 | Epoch 03/08 | train=0.2289 | val=0.4342 | l1=0.3467 | sam=0.2153 | lr=3.46e-04 | 402.8s | vram=2381MB [BEST]
+2026-12-17 12:44:47,028 | INFO | trainer.multimodal_unet_v1 | Epoch 04 step 250/900 | avg_loss=0.2200 | 94.9s
+2026-12-17 12:46:22,271 | INFO | trainer.multimodal_unet_v1 | Epoch 04 step 500/900 | avg_loss=0.2169 | 190.2s
+2026-12-17 12:47:57,294 | INFO | trainer.multimodal_unet_v1 | Epoch 04 step 750/900 | avg_loss=0.2147 | 285.2s
+2026-12-17 12:49:54,539 | INFO | trainer.multimodal_unet_v1 | Epoch 04/08 | train=0.2159 | val=0.4318 | l1=0.3457 | sam=0.2213 | lr=2.51e-04 | 401.2s | vram=2381MB [BEST]
+2026-12-17 12:51:29,521 | INFO | trainer.multimodal_unet_v1 | Epoch 05 step 250/900 | avg_loss=0.2074 | 95.0s
+2026-12-17 12:53:04,503 | INFO | trainer.multimodal_unet_v1 | Epoch 05 step 500/900 | avg_loss=0.2042 | 190.0s
+2026-12-17 12:54:39,504 | INFO | trainer.multimodal_unet_v1 | Epoch 05 step 750/900 | avg_loss=0.2051 | 285.0s
+2026-12-17 12:56:36,170 | INFO | trainer.multimodal_unet_v1 | Epoch 05/08 | train=0.2061 | val=0.4140 | l1=0.3332 | sam=0.2191 | lr=1.55e-04 | 400.3s | vram=2381MB [BEST]
+2026-12-17 12:58:11,013 | INFO | trainer.multimodal_unet_v1 | Epoch 06 step 250/900 | avg_loss=0.2007 | 94.8s
+2026-12-17 12:59:44,730 | INFO | trainer.multimodal_unet_v1 | Epoch 06 step 500/900 | avg_loss=0.1986 | 188.6s
+2026-12-17 13:01:20,869 | INFO | trainer.multimodal_unet_v1 | Epoch 06 step 750/900 | avg_loss=0.1984 | 284.7s
+2026-12-17 13:03:18,716 | INFO | trainer.multimodal_unet_v1 | Epoch 06/08 | train=0.1981 | val=0.4256 | l1=0.3415 | sam=0.2275 | lr=7.41e-05 | 401.8s | vram=2381MB
+2026-12-17 13:05:01,103 | INFO | trainer.multimodal_unet_v1 | Epoch 07 step 250/900 | avg_loss=0.1946 | 102.4s
+2026-12-17 13:07:00,485 | INFO | trainer.multimodal_unet_v1 | Epoch 07 step 500/900 | avg_loss=0.1938 | 221.8s
+2026-12-17 13:09:00,298 | INFO | trainer.multimodal_unet_v1 | Epoch 07 step 750/900 | avg_loss=0.1923 | 341.6s
+2026-12-17 13:11:31,807 | INFO | trainer.multimodal_unet_v1 | Epoch 07/08 | train=0.1920 | val=0.4210 | l1=0.3386 | sam=0.2212 | lr=2.00e-05 | 492.4s | vram=2381MB
+2026-12-17 13:13:36,926 | INFO | trainer.multimodal_unet_v1 | Epoch 08 step 250/900 | avg_loss=0.1894 | 125.1s
+2026-12-17 13:15:43,151 | INFO | trainer.multimodal_unet_v1 | Epoch 08 step 500/900 | avg_loss=0.1908 | 251.3s
+2026-12-17 13:17:49,129 | INFO | trainer.multimodal_unet_v1 | Epoch 08 step 750/900 | avg_loss=0.1894 | 377.3s
+2026-12-17 13:20:25,335 | INFO | trainer.multimodal_unet_v1 | Epoch 08/08 | train=0.1894 | val=0.4409 | l1=0.3518 | sam=0.2249 | lr=1.00e-06 | 532.8s | vram=2381MB

@@ -1,0 +1,16 @@
+{
+  "total_checked": 5144,
+  "valid_triplets": 5144,
+  "invalid_triplets": 0,
+  "distinct_valid_rois": 8,
+  "crs_counts": {
+    "EPSG:32737": 784,
+    "EPSG:32652": 781,
+    "EPSG:32650": 764,
+    "EPSG:32628": 700,
+    "EPSG:32649": 695,
+    "EPSG:32634": 669,
+    "EPSG:32632": 435,
+    "EPSG:32615": 316
+  }
+}

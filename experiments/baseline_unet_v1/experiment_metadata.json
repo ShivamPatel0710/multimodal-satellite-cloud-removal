@@ -1,0 +1,53 @@
+{
+  "experiment_id": "baseline_unet_v1",
+  "config": {
+    "experiment_id": "baseline_unet_v1",
+    "seed": 42,
+    "data": {
+      "processed_dir": "datasets/processed",
+      "train_csv": "datasets/processed/splits/train.csv",
+      "val_csv": "datasets/processed/splits/val.csv",
+      "test_csv": "datasets/processed/splits/test.csv",
+      "norm_config": "datasets/processed/splits/normalization_stats.json",
+      "augment": true
+    },
+    "model": {
+      "type": "baseline",
+      "in_channels": 13,
+      "out_channels": 13,
+      "base_channels": 32
+    },
+    "loss": {
+      "l1_weight": 1.0,
+      "mse_weight": 0.25,
+      "sam_weight": 0.1
+    },
+    "training": {
+      "epochs": 8,
+      "batch_size": 4,
+      "grad_accum_steps": 2,
+      "lr": 0.0005,
+      "min_lr": 1e-06,
+      "weight_decay": 0.0001,
+      "grad_clip_norm": 1.0,
+      "early_stopping_patience": 4,
+      "num_workers": 0,
+      "use_amp": false
+    }
+  },
+  "num_trainable_params": 6230349,
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce GTX 1650",
+  "use_amp": false,
+  "python_version": "3.11.18",
+  "torch_version": "2.11.0+cu128",
+  "train_samples": 3599,
+  "val_samples": 781,
+  "completed_epochs": 8,
+  "best_epoch": 7,
+  "best_val_loss": 0.4259251190387473,
+  "peak_vram_mb": 1311.7,
+  "run_duration_sec": 2739.79,
+  "best_checkpoint": "C:\\Satellite_AI_Project\\checkpoints\\baseline_unet_v1\\best_checkpoint.pt",
+  "latest_checkpoint": "C:\\Satellite_AI_Project\\checkpoints\\baseline_unet_v1\\latest_checkpoint.pt"
+}

@@ -1,0 +1,34 @@
+{
+  "per_modality": {
+    "s1": {
+      "total_tifs": 29117,
+      "duplicates": 0
+    },
+    "s2": {
+      "total_tifs": 29117,
+      "duplicates": 0
+    },
+    "s2_cloudy": {
+      "total_tifs": 29117,
+      "duplicates": 0
+    }
+  },
+  "matched_triplets": 29117,
+  "unmatched_counts": {
+    "s1": 0,
+    "s2": 0,
+    "s2_cloudy": 0
+  },
+  "total_uncompressed_bytes": 114663794212,
+  "total_rois": 41,
+  "other_files": {
+    "s1": [],
+    "s2": [],
+    "s2_cloudy": []
+  },
+  "parse_errors": {
+    "s1": [],
+    "s2": [],
+    "s2_cloudy": []
+  }
+}

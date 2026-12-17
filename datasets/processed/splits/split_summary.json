@@ -1,0 +1,41 @@
+{
+  "seed": 42,
+  "ratios_requested": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "total_valid_triplets": 5144,
+  "total_rois": 8,
+  "splits": {
+    "train": {
+      "num_rois": 6,
+      "roi_ids": [
+        1,
+        6,
+        58,
+        109,
+        124,
+        147
+      ],
+      "num_triplets": 3599,
+      "proportion": 0.6997
+    },
+    "val": {
+      "num_rois": 1,
+      "roi_ids": [
+        115
+      ],
+      "num_triplets": 781,
+      "proportion": 0.1518
+    },
+    "test": {
+      "num_rois": 1,
+      "roi_ids": [
+        100
+      ],
+      "num_triplets": 764,
+      "proportion": 0.1485
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "target_triplets": 5000,
+  "actual_triplets": 5144,
+  "num_selected_rois": 8,
+  "selected_roi_ids": [
+    1,
+    6,
+    58,
+    100,
+    109,
+    115,
+    124,
+    147
+  ],
+  "pinned_rois": [
+    1
+  ],
+  "expected_total_bytes": 20257257184,
+  "expected_total_gb": 18.866,
+  "already_extracted_bytes": 39380360,
+  "expected_additional_bytes": 20217876824,
+  "expected_additional_gb": 18.829,
+  "disk_free_gb_before": 79.895,
+  "projected_free_gb_after": 61.066,
+  "min_free_reserve_gb": 40.0
+}
